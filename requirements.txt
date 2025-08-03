@@ -1,0 +1,49 @@
+# Flask核心框架
+Flask==2.3.3
+
+# 数据库相关
+Flask-SQLAlchemy==3.0.5
+SQLAlchemy==2.0.21
+
+# 用户认证
+Flask-Login==0.6.3
+
+# 表单处理
+Flask-WTF==1.1.1
+WTForms==3.0.1
+
+# 密码加密
+Werkzeug==2.3.7
+
+# 管理后台（可选）
+Flask-Admin==1.6.1
+
+# 邮件发送（可选）
+Flask-Mail==0.9.1
+
+# 分页支持
+Flask-SQLAlchemy==3.0.5
+
+# 环境变量管理
+python-dotenv==1.0.0
+
+# 日期时间处理
+python-dateutil==2.8.2
+
+# JSON处理
+orjson==3.9.7
+
+# HTTP请求（用于第三方API）
+requests==2.31.0
+
+# 生产环境WSGI服务器
+gunicorn==21.2.0
+
+# 数据库迁移（可选）
+Flask-Migrate==4.0.5
+
+# 缓存支持（可选）
+Flask-Caching==2.1.0
+
+# CORS支持（如果需要API）
+Flask-CORS==4.0.0
